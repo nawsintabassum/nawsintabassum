@@ -3,26 +3,26 @@
 <rect x="1" y="1" width="493" height="228" rx="12" fill="#1a1b27" stroke="#414868"/>
 <text x="24" y="34" fill="#7aa2f7" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Top Languages by Repository</text>
 <circle cx="112" cy="137" r="65" fill="none" stroke="#343044" stroke-width="17"/>
-<circle cx="112" cy="137" r="65" fill="none" stroke="#ff3e8a" stroke-width="17" stroke-dasharray="166.33 242.08" stroke-dashoffset="0.00" transform="rotate(-90 112 137)"/>
-<circle cx="112" cy="137" r="65" fill="none" stroke="#7dcfff" stroke-width="17" stroke-dasharray="98.36 310.05" stroke-dashoffset="-166.33" transform="rotate(-90 112 137)"/>
-<circle cx="112" cy="137" r="65" fill="none" stroke="#ffd43b" stroke-width="17" stroke-dasharray="76.24 332.17" stroke-dashoffset="-264.68" transform="rotate(-90 112 137)"/>
-<circle cx="112" cy="137" r="65" fill="none" stroke="#bb9af7" stroke-width="17" stroke-dasharray="42.83 365.58" stroke-dashoffset="-340.92" transform="rotate(-90 112 137)"/>
-<circle cx="112" cy="137" r="65" fill="none" stroke="#9ece6a" stroke-width="17" stroke-dasharray="24.53 383.88" stroke-dashoffset="-383.75" transform="rotate(-90 112 137)"/>
+<circle cx="112" cy="137" r="65" fill="none" stroke="#ff3e8a" stroke-width="17" stroke-dasharray="164.88 243.53" stroke-dashoffset="0.00" transform="rotate(-90 112 137)"/>
+<circle cx="112" cy="137" r="65" fill="none" stroke="#7dcfff" stroke-width="17" stroke-dasharray="99.42 308.99" stroke-dashoffset="-164.88" transform="rotate(-90 112 137)"/>
+<circle cx="112" cy="137" r="65" fill="none" stroke="#ffd43b" stroke-width="17" stroke-dasharray="75.19 333.22" stroke-dashoffset="-264.30" transform="rotate(-90 112 137)"/>
+<circle cx="112" cy="137" r="65" fill="none" stroke="#bb9af7" stroke-width="17" stroke-dasharray="44.60 363.81" stroke-dashoffset="-339.49" transform="rotate(-90 112 137)"/>
+<circle cx="112" cy="137" r="65" fill="none" stroke="#9ece6a" stroke-width="17" stroke-dasharray="24.19 384.21" stroke-dashoffset="-384.09" transform="rotate(-90 112 137)"/>
 <text x="112" y="132" text-anchor="middle" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">5 Languages</text>
 <text x="112" y="151" text-anchor="middle" fill="#7aa2f7" font-family="Segoe UI,Arial,sans-serif" font-size="11">Distribution</text>
 <circle cx="215" cy="79" r="4.5" fill="#ff3e8a"/>
 <text x="228" y="83" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">HTML</text>
-<text x="465" y="83" text-anchor="end" fill="#ff3e8a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">40.7%</text>
+<text x="465" y="83" text-anchor="end" fill="#ff3e8a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">40.4%</text>
 <circle cx="215" cy="106" r="4.5" fill="#7dcfff"/>
 <text x="228" y="110" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">JavaScript</text>
-<text x="465" y="110" text-anchor="end" fill="#7dcfff" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">24.1%</text>
+<text x="465" y="110" text-anchor="end" fill="#7dcfff" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">24.3%</text>
 <circle cx="215" cy="133" r="4.5" fill="#ffd43b"/>
 <text x="228" y="137" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">TypeScript</text>
-<text x="465" y="137" text-anchor="end" fill="#ffd43b" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">18.7%</text>
+<text x="465" y="137" text-anchor="end" fill="#ffd43b" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">18.4%</text>
 <circle cx="215" cy="160" r="4.5" fill="#bb9af7"/>
 <text x="228" y="164" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">CSS</text>
-<text x="465" y="164" text-anchor="end" fill="#bb9af7" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">10.5%</text>
+<text x="465" y="164" text-anchor="end" fill="#bb9af7" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">10.9%</text>
 <circle cx="215" cy="187" r="4.5" fill="#9ece6a"/>
 <text x="228" y="191" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">Python</text>
-<text x="465" y="191" text-anchor="end" fill="#9ece6a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">6.0%</text>
+<text x="465" y="191" text-anchor="end" fill="#9ece6a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">5.9%</text>
 </svg>
