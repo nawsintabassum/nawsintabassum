@@ -2,38 +2,38 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#bb9af7"/></linearGradient></defs>
 <rect x="1" y="1" width="493" height="228" rx="12" fill="#1a1b27" stroke="#414868"/>
 <text x="24" y="34" fill="#7aa2f7" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Commits by Hours</text>
-<text x="24" y="53" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="10">Bangladesh Time (UTC+6) | Total: 254</text>
-<rect x="25" y="164.79" width="12" height="17.21" rx="3" fill="#7aa2f7"/>
+<text x="24" y="53" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="10">Bangladesh Time (UTC+6) | Total: 255</text>
+<rect x="25" y="165.06" width="12" height="16.94" rx="3" fill="#7aa2f7"/>
 <text x="31.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">00</text>
-<rect x="43" y="168.23" width="12" height="13.77" rx="3" fill="#7aa2f7"/>
+<rect x="43" y="168.45" width="12" height="13.55" rx="3" fill="#7aa2f7"/>
 <rect x="61" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
-<rect x="79" y="180.28" width="12" height="2.00" rx="3" fill="#7aa2f7"/>
+<rect x="79" y="180.31" width="12" height="2.00" rx="3" fill="#7aa2f7"/>
 <text x="85.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">03</text>
 <rect x="97" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
 <rect x="115" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
 <rect x="133" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
 <text x="139.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">06</text>
-<rect x="151" y="180.28" width="12" height="2.00" rx="3" fill="#7aa2f7"/>
+<rect x="151" y="180.31" width="12" height="2.00" rx="3" fill="#7aa2f7"/>
 <rect x="169" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
 <rect x="187" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
 <text x="193.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">09</text>
-<rect x="205" y="178.56" width="12" height="3.44" rx="3" fill="#7aa2f7"/>
-<rect x="223" y="173.39" width="12" height="8.61" rx="3" fill="#7aa2f7"/>
+<rect x="205" y="178.61" width="12" height="3.39" rx="3" fill="#7aa2f7"/>
+<rect x="223" y="173.53" width="12" height="8.47" rx="3" fill="#7aa2f7"/>
 <rect x="241" y="77.00" width="12" height="105.00" rx="3" fill="#7aa2f7"/>
 <text x="247.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">12</text>
-<rect x="259" y="137.25" width="12" height="44.75" rx="3" fill="#7aa2f7"/>
-<rect x="277" y="169.95" width="12" height="12.05" rx="3" fill="#7aa2f7"/>
+<rect x="259" y="137.97" width="12" height="44.03" rx="3" fill="#7aa2f7"/>
+<rect x="277" y="170.15" width="12" height="11.85" rx="3" fill="#7aa2f7"/>
 <rect x="295" y="182.00" width="12" height="2.00" rx="3" fill="#414868"/>
 <text x="301.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">15</text>
-<rect x="313" y="180.28" width="12" height="2.00" rx="3" fill="#7aa2f7"/>
-<rect x="331" y="175.11" width="12" height="6.89" rx="3" fill="#7aa2f7"/>
-<rect x="349" y="142.41" width="12" height="39.59" rx="3" fill="#7aa2f7"/>
+<rect x="313" y="180.31" width="12" height="2.00" rx="3" fill="#7aa2f7"/>
+<rect x="331" y="175.23" width="12" height="6.77" rx="3" fill="#7aa2f7"/>
+<rect x="349" y="143.05" width="12" height="38.95" rx="3" fill="#7aa2f7"/>
 <text x="355.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">18</text>
-<rect x="367" y="140.69" width="12" height="41.31" rx="3" fill="#7aa2f7"/>
-<rect x="385" y="78.72" width="12" height="103.28" rx="3" fill="#7aa2f7"/>
-<rect x="403" y="171.67" width="12" height="10.33" rx="3" fill="#7aa2f7"/>
+<rect x="367" y="141.35" width="12" height="40.65" rx="3" fill="#7aa2f7"/>
+<rect x="385" y="80.39" width="12" height="101.61" rx="3" fill="#7aa2f7"/>
+<rect x="403" y="171.84" width="12" height="10.16" rx="3" fill="#7aa2f7"/>
 <text x="409.0" y="201" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">21</text>
-<rect x="421" y="159.62" width="12" height="22.38" rx="3" fill="#7aa2f7"/>
-<rect x="439" y="178.56" width="12" height="3.44" rx="3" fill="#7aa2f7"/>
+<rect x="421" y="159.98" width="12" height="22.02" rx="3" fill="#7aa2f7"/>
+<rect x="439" y="178.61" width="12" height="3.39" rx="3" fill="#7aa2f7"/>
 <text x="24" y="220" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="9">Hour of day (00–23)</text>
 </svg>
